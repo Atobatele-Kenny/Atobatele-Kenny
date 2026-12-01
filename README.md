@@ -1,16 +1,72 @@
-## Hi there 👋
 
-<!--
-**Atobatele-Kenny/Atobatele-Kenny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Kehinde Oderemi
 
-Here are some ideas to get you started:
+**Principal Solutions Architect | Doctoral Researcher**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Engineering from first principles.
+
+I am an engineer and solutions architect working at the intersection of systems architecture, cloud engineering, distributed computing and mathematical optimisation.
+
+My approach to engineering begins with understanding the fundamental problem, reasoning from underlying principles and designing solutions around measurable objectives, rather than starting with a particular technology or platform.
+
+---
+
+## Engineering & Architecture
+
+My professional interests and engineering practice span:
+
+- Enterprise and distributed systems architecture
+- Cloud infrastructure and platform engineering
+- Multi-cloud networking and connectivity
+- Infrastructure as code and engineering automation
+- Cloud-native application architecture
+- Identity, security and systems resilience
+- Cloud economics and resource optimisation
+- Technical strategy and engineering leadership
+
+## Computational Research
+
+I am pursuing doctoral research in Computing and Mathematics, exploring the intersection of mathematical reasoning and computational systems.
+
+My research interests include:
+
+- Adaptive resource allocation in distributed systems
+- Mathematical optimisation under uncertainty
+- Control-theoretic approaches to computational systems
+- Distributed systems performance and scalability
+- Multi-objective optimisation
+- Computational modelling and experimental validation
+
+## Engineering Portfolio
+
+My independent engineering portfolio is being developed around enterprise reference architectures, reproducible implementations and practical engineering frameworks.
+
+| Engineering domain | Focus |
+|---|---|
+| Enterprise Architecture | Cloud foundations, governance and architectural design |
+| Virtual Desktop Infrastructure | Azure Virtual Desktop and application delivery |
+| Distributed Infrastructure | Multi-cloud networking and connectivity |
+| Platform Engineering | Cloud-native systems and automation |
+| Security Engineering | Identity, observability and resilience |
+| FinOps | Cloud economics and resource optimisation |
+| Computational Research | Mathematical modelling and experimental evaluation |
+
+## Engineering Principles
+
+- Understand the problem before selecting the technology.
+- Reason from first principles.
+- Design for security, resilience and scalability.
+- Make architectural trade-offs explicit.
+- Validate assumptions through evidence.
+- Treat simplicity as an engineering objective.
+- Build systems that can be understood, maintained and evolved.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/oderemikehinde/) · [GitHub](https://github.com/Atobatele-Kenny)
+
+---
+
+**ATOBATELE**
+
+*Engineering · Architecture · Computational Research*
