@@ -6,7 +6,7 @@
 
 > Engineering from first principles.
 
-I am an Engineer and Solutions architect working at the intersection of systems architecture, cloud engineering, distributed computing and mathematical optimisation.
+I am an Engineer and Solutions Architect working at the intersection of systems architecture, cloud engineering, distributed computing and mathematical optimisation.
 
 My approach to engineering begins with understanding the fundamental problem, reasoning from underlying principles and designing solutions around measurable objectives, rather than starting with a particular technology or platform.
 
@@ -45,7 +45,7 @@ My professional interests and engineering practice span:
 
 ## Computational Research
 
-I am pursuing a doctoral research in Computing and Mathematics, exploring the intersection of mathematical reasoning and computational systems.
+I am pursuing doctoral research in Computing and Mathematics, exploring the intersection of mathematical reasoning and computational systems.
 
 My research interests include:
 
@@ -58,7 +58,7 @@ My research interests include:
 
 ## Engineering Portfolio
 
-My independent engineering portfolio revolve around enterprise reference architectures, reproducible implementations and practical engineering frameworks.
+My independent engineering portfolio revolves around enterprise reference architectures, reproducible implementations and practical engineering frameworks.
 
 | Engineering domain | Focus |
 |---|---|
