@@ -1,3 +1,4 @@
+![Engineering from first principles](banner.png)
 
 # Kehinde Oderemi
 
@@ -23,6 +24,24 @@ My professional interests and engineering practice span:
 - Identity, security and systems resilience
 - Cloud economics and resource optimisation
 - Technical strategy and engineering leadership
+## Cloud Platforms & Technology Stack
+
+| Cloud Platform | Proficiency |
+|---|---|
+| Microsoft Azure | Advanced expertise |
+| Amazon Web Services (AWS) | Advanced expertise |
+| Google Cloud Platform (GCP) | Working knowledge |
+| Oracle Cloud Infrastructure (OCI) | Working knowledge |
+
+**Infrastructure & Automation:** Terraform, Bicep, PowerShell, Python, Bash
+
+**Platform Engineering:** Kubernetes, Docker, GitHub Actions, CI/CD
+
+**Networking:** Hybrid connectivity, IPsec, BGP, TCP/IP, DNS, network segmentation
+
+**Security & Identity:** Microsoft Entra ID, AWS IAM, Keycloak, OAuth 2.0, OIDC
+
+**Data & Computational Engineering:** SQL, PostgreSQL, mathematical optimisation, computational modelling
 
 ## Computational Research
 
